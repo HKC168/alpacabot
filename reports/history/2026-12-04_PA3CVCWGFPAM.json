@@ -1,228 +1,228 @@
 {
   "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T10:31:42.575190",
+  "generated_at": "2026-12-04T19:39:55.077066",
   "account_id": "PA3CVCWGFPAM",
   "account_name": "Han Paper Account",
   "strategy_id": "top10_nasdaq_equal",
   "nav": {
-    "current": 90986.53,
-    "previous_day": 90986.53,
+    "current": 89977.58,
+    "previous_day": 89977.58,
     "change_pct": 0.0
   },
   "cash": 1921.36,
-  "equity": 90986.53,
-  "buying_power": 250058.96,
+  "equity": 89977.58,
+  "buying_power": 247316.99,
   "drawdown": {
-    "current_pct": 16.4121,
+    "current_pct": 17.339,
     "max_pct": 21.9642,
     "peak_nav": 108851.33
   },
   "benchmark": {
-    "nasdaq_1d_pct": 0.3403,
-    "sp500_1d_pct": 0.0638
+    "nasdaq_1d_pct": -2.155,
+    "sp500_1d_pct": -1.3065
   },
   "holdings": [
     {
       "symbol": "AAPL",
       "qty": 27.0,
-      "market_value": 9385.2,
+      "market_value": 9337.41,
       "avg_cost": 352.729259,
-      "current_price": 347.6,
-      "unrealized_pl": -138.489993,
-      "unrealized_plpc": -0.01454
+      "current_price": 345.83,
+      "unrealized_pl": -186.279993,
+      "unrealized_plpc": -0.01956
     },
     {
       "symbol": "AMD",
       "qty": 19.0,
-      "market_value": 8786.36,
+      "market_value": 8648.04,
       "avg_cost": 518.913684,
-      "current_price": 462.44,
-      "unrealized_pl": -1072.999996,
-      "unrealized_plpc": -0.10883
+      "current_price": 455.16,
+      "unrealized_pl": -1211.319996,
+      "unrealized_plpc": -0.12286
     },
     {
       "symbol": "AMZN",
       "qty": 36.0,
-      "market_value": 9194.76,
+      "market_value": 9181.08,
       "avg_cost": 271.961389,
-      "current_price": 255.41,
-      "unrealized_pl": -595.850004,
-      "unrealized_plpc": -0.06086
+      "current_price": 255.03,
+      "unrealized_pl": -609.530004,
+      "unrealized_plpc": -0.06226
     },
     {
       "symbol": "AVGO",
       "qty": 27.0,
-      "market_value": 8925.39,
+      "market_value": 8603.685,
       "avg_cost": 355.396296,
-      "current_price": 330.57,
-      "unrealized_pl": -670.309992,
-      "unrealized_plpc": -0.06986
+      "current_price": 318.655,
+      "unrealized_pl": -992.014992,
+      "unrealized_plpc": -0.10338
     },
     {
       "symbol": "GOOGL",
       "qty": 31.0,
-      "market_value": 8917.46,
+      "market_value": 8864.76,
       "avg_cost": 293.163226,
-      "current_price": 287.66,
-      "unrealized_pl": -170.600006,
-      "unrealized_plpc": -0.01877
+      "current_price": 285.96,
+      "unrealized_pl": -223.300006,
+      "unrealized_plpc": -0.02457
     },
     {
       "symbol": "META",
       "qty": 14.0,
-      "market_value": 8717.8,
+      "market_value": 8788.5,
       "avg_cost": 624.893571,
-      "current_price": 622.7,
-      "unrealized_pl": -30.709994,
-      "unrealized_plpc": -0.00351
+      "current_price": 627.75,
+      "unrealized_pl": 39.990006,
+      "unrealized_plpc": 0.00457
     },
     {
       "symbol": "MSFT",
       "qty": 19.0,
-      "market_value": 8713.02,
+      "market_value": 8563.3,
       "avg_cost": 515.59,
-      "current_price": 458.58,
-      "unrealized_pl": -1083.19,
-      "unrealized_plpc": -0.11057
+      "current_price": 450.7,
+      "unrealized_pl": -1232.91,
+      "unrealized_plpc": -0.12586
     },
     {
       "symbol": "MU",
       "qty": 12.0,
-      "market_value": 8800.68,
+      "market_value": 8899.56,
       "avg_cost": 707.335833,
-      "current_price": 733.39,
-      "unrealized_pl": 312.650004,
-      "unrealized_plpc": 0.03683
+      "current_price": 741.63,
+      "unrealized_pl": 411.530004,
+      "unrealized_plpc": 0.04848
     },
     {
       "symbol": "NVDA",
       "qty": 61.0,
-      "market_value": 8863.3,
+      "market_value": 8512.55,
       "avg_cost": 155.587705,
-      "current_price": 145.3,
-      "unrealized_pl": -627.550005,
-      "unrealized_plpc": -0.06612
+      "current_price": 139.55,
+      "unrealized_pl": -978.300005,
+      "unrealized_plpc": -0.10308
     },
     {
       "symbol": "TSLA",
       "qty": 21.0,
-      "market_value": 8761.2,
+      "market_value": 8657.334,
       "avg_cost": 390.880952,
-      "current_price": 417.2,
-      "unrealized_pl": 552.700008,
-      "unrealized_plpc": 0.06733
+      "current_price": 412.254,
+      "unrealized_pl": 448.834008,
+      "unrealized_plpc": 0.05468
     }
   ],
   "top10_today": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "market_cap": 5040487530496.0,
-      "price": 346.85,
-      "pe_ratio": 39.06,
+      "market_cap": 5025664335872.0,
+      "price": 345.83,
+      "pe_ratio": 38.51,
       "rank": 1,
-      "1d_pct": -1.1683,
-      "1w_pct": -2.4551,
-      "1m_pct": 4.5838
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "market_cap": 3635813810176.0,
-      "price": 150.57,
-      "pe_ratio": 16.3,
-      "rank": 2,
-      "1d_pct": -0.758,
-      "1w_pct": 1.0118,
-      "1m_pct": -27.0353
+      "1d_pct": -0.2883,
+      "1w_pct": -3.5394,
+      "1m_pct": -0.972
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "market_cap": 3586282487808.0,
-      "price": 291.71,
-      "pe_ratio": 15.23,
+      "market_cap": 3515530608640.0,
+      "price": 285.955,
+      "pe_ratio": 14.93,
+      "rank": 2,
+      "1d_pct": -1.9677,
+      "1w_pct": 4.0042,
+      "1m_pct": -1.0245
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "market_cap": 3369472098304.0,
+      "price": 139.54,
+      "pe_ratio": 14.99,
       "rank": 3,
-      "1d_pct": 0.0274,
-      "1w_pct": 6.8143,
-      "1m_pct": 4.171
+      "1d_pct": -7.2673,
+      "1w_pct": -7.0697,
+      "1m_pct": -30.12
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "market_cap": 3468849577984.0,
-      "price": 467.11,
-      "pe_ratio": 24.38,
+      "market_cap": 3346985910272.0,
+      "price": 450.7,
+      "pe_ratio": 23.52,
       "rank": 4,
-      "1d_pct": -1.9789,
-      "1w_pct": -4.6578,
-      "1m_pct": -10.1687
+      "1d_pct": -3.4703,
+      "1w_pct": -8.5117,
+      "1m_pct": -18.717
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "market_cap": 2798223884288.0,
-      "price": 258.78,
-      "pe_ratio": 20.92,
+      "market_cap": 2757728665600.0,
+      "price": 255.035,
+      "pe_ratio": 20.62,
       "rank": 5,
-      "1d_pct": -1.4059,
-      "1w_pct": 5.8708,
-      "1m_pct": 3.2271
+      "1d_pct": -1.4027,
+      "1w_pct": 0.4053,
+      "1m_pct": -4.0898
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "market_cap": 1678973468672.0,
-      "price": 424.76,
-      "pe_ratio": 466.77,
+      "market_cap": 1629682663424.0,
+      "price": 412.29,
+      "pe_ratio": 453.07,
       "rank": 6,
-      "1d_pct": 0.04,
-      "1w_pct": 11.7378,
-      "1m_pct": 6.5897
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "market_cap": 1642510548992.0,
-      "price": 344.08,
-      "pe_ratio": 41.71,
-      "rank": 7,
-      "1d_pct": 1.093,
-      "1w_pct": 14.3655,
-      "1m_pct": 3.598
+      "1d_pct": -2.8487,
+      "1w_pct": 3.165,
+      "1m_pct": 7.1315
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "market_cap": 1604066869248.0,
-      "price": 627.51,
-      "pe_ratio": 20.7,
+      "market_cap": 1604757094400.0,
+      "price": 627.78,
+      "pe_ratio": 20.71,
+      "rank": 7,
+      "1d_pct": 0.0558,
+      "1w_pct": -0.1749,
+      "1m_pct": -0.3397
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "market_cap": 1521546821632.0,
+      "price": 318.74,
+      "pe_ratio": 38.64,
       "rank": 8,
-      "1d_pct": -2.9073,
-      "1w_pct": 2.889,
-      "1m_pct": 1.0434
+      "1d_pct": -7.3544,
+      "1w_pct": 2.0603,
+      "1m_pct": -2.06
     },
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "market_cap": 863798427648.0,
-      "price": 761.1,
-      "pe_ratio": 9.68,
+      "market_cap": 841431449600.0,
+      "price": 741.3922,
+      "pe_ratio": 9.97,
       "rank": 9,
-      "1d_pct": 5.7803,
-      "1w_pct": 26.5863,
-      "1m_pct": -10.9929
+      "1d_pct": -2.5581,
+      "1w_pct": 14.6348,
+      "1m_pct": -6.7402
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "market_cap": 811693834240.0,
-      "price": 490.43,
-      "pe_ratio": 104.79,
+      "market_cap": 753344446464.0,
+      "price": 455.175,
+      "pe_ratio": 97.26,
       "rank": 10,
-      "1d_pct": 7.1393,
-      "1w_pct": 20.7866,
-      "1m_pct": 1.3495
+      "1d_pct": -7.1386,
+      "1w_pct": 7.2738,
+      "1m_pct": -6.8252
     }
   ],
   "prediction_tomorrow": [
@@ -233,12 +233,12 @@
     },
     {
       "rank": 2,
-      "symbol": "NVDA",
+      "symbol": "GOOGL",
       "reason": "市值持續居前10，保持觀察"
     },
     {
       "rank": 3,
-      "symbol": "GOOGL",
+      "symbol": "NVDA",
       "reason": "市值持續居前10，保持觀察"
     },
     {
@@ -258,12 +258,12 @@
     },
     {
       "rank": 7,
-      "symbol": "AVGO",
+      "symbol": "META",
       "reason": "市值持續居前10，保持觀察"
     },
     {
       "rank": 8,
-      "symbol": "META",
+      "symbol": "AVGO",
       "reason": "市值持續居前10，保持觀察"
     },
     {
@@ -1283,127 +1283,127 @@
     "科技龍頭": [
       {
         "symbol": "AAPL",
-        "price": 346.85,
-        "pe_ratio": 39.06,
-        "1d_pct": -1.1683,
-        "1w_pct": -2.4551,
-        "1m_pct": 4.5838
+        "price": 345.8787,
+        "pe_ratio": 38.52,
+        "1d_pct": -0.2883,
+        "1w_pct": -3.5394,
+        "1m_pct": -0.972
       },
       {
         "symbol": "MSFT",
-        "price": 467.11,
-        "pe_ratio": 24.38,
-        "1d_pct": -1.9789,
-        "1w_pct": -4.6578,
-        "1m_pct": -10.1687
+        "price": 450.9195,
+        "pe_ratio": 23.53,
+        "1d_pct": -3.4703,
+        "1w_pct": -8.5117,
+        "1m_pct": -18.717
       },
       {
         "symbol": "NVDA",
-        "price": 150.57,
-        "pe_ratio": 16.3,
-        "1d_pct": -0.758,
-        "1w_pct": 1.0118,
-        "1m_pct": -27.0353
+        "price": 139.615,
+        "pe_ratio": 15.0,
+        "1d_pct": -7.2673,
+        "1w_pct": -7.0697,
+        "1m_pct": -30.12
       },
       {
         "symbol": "GOOGL",
-        "price": 291.71,
-        "pe_ratio": 15.23,
-        "1d_pct": 0.0274,
-        "1w_pct": 6.8143,
-        "1m_pct": 4.171
+        "price": 285.97,
+        "pe_ratio": 14.93,
+        "1d_pct": -1.9677,
+        "1w_pct": 4.0042,
+        "1m_pct": -1.0245
       },
       {
         "symbol": "META",
-        "price": 627.51,
-        "pe_ratio": 20.7,
-        "1d_pct": -2.9073,
-        "1w_pct": 2.889,
-        "1m_pct": 1.0434
+        "price": 627.92,
+        "pe_ratio": 20.72,
+        "1d_pct": 0.0558,
+        "1w_pct": -0.1749,
+        "1m_pct": -0.3397
       }
     ],
     "AI 概念": [
       {
         "symbol": "AMD",
-        "price": 490.43,
-        "pe_ratio": 104.79,
-        "1d_pct": 7.1393,
-        "1w_pct": 20.7866,
-        "1m_pct": 1.3495
+        "price": 455.36,
+        "pe_ratio": 97.32,
+        "1d_pct": -7.1386,
+        "1w_pct": 7.2738,
+        "1m_pct": -6.8252
       },
       {
         "symbol": "PLTR",
-        "price": 181.77,
-        "pe_ratio": 121.99,
-        "1d_pct": -1.126,
-        "1w_pct": 11.1132,
-        "1m_pct": 3.6317
+        "price": 179.535,
+        "pe_ratio": 120.49,
+        "1d_pct": -1.2296,
+        "1w_pct": 4.2778,
+        "1m_pct": 4.5632
       },
       {
         "symbol": "AI",
-        "price": 7.19,
-        "pe_ratio": -15.29,
-        "1d_pct": -34.4576,
-        "1w_pct": -28.1,
-        "1m_pct": -37.695
+        "price": 6.9101,
+        "pe_ratio": -14.7,
+        "1d_pct": -3.8929,
+        "1w_pct": -32.3865,
+        "1m_pct": -42.2232
       },
       {
         "symbol": "SNOW",
-        "price": 283.61,
-        "pe_ratio": 90.37,
-        "1d_pct": -5.0678,
-        "1w_pct": 5.9353,
-        "1m_pct": -3.8741
+        "price": 292.585,
+        "pe_ratio": 93.23,
+        "1d_pct": 3.1646,
+        "1w_pct": 5.8978,
+        "1m_pct": 0.6831
       },
       {
         "symbol": "CRWD",
-        "price": 271.62,
-        "pe_ratio": 1940.14,
-        "1d_pct": 13.5298,
-        "1w_pct": 29.7754,
-        "1m_pct": 11.0103
+        "price": 266.54,
+        "pe_ratio": 2221.42,
+        "1d_pct": -1.8592,
+        "1w_pct": 22.7302,
+        "1m_pct": 10.61
       }
     ],
     "ETF": [
       {
         "symbol": "QQQ",
-        "price": 672.16,
-        "pe_ratio": 25.25,
-        "1d_pct": 0.8855,
-        "1w_pct": 6.0306,
-        "1m_pct": -1.9146
+        "price": 657.84,
+        "pe_ratio": 24.71,
+        "1d_pct": -2.1304,
+        "1w_pct": 1.0522,
+        "1m_pct": -4.9295
       },
       {
         "symbol": "SPY",
-        "price": 739.18,
-        "pe_ratio": 22.42,
-        "1d_pct": 0.0433,
-        "1w_pct": 3.1366,
-        "1m_pct": -2.011
+        "price": 729.875,
+        "pe_ratio": 22.14,
+        "1d_pct": -1.2588,
+        "1w_pct": 0.2135,
+        "1m_pct": -4.8167
       },
       {
         "symbol": "ARKK",
-        "price": 74.61,
-        "pe_ratio": 48.15,
-        "1d_pct": -0.2407,
-        "1w_pct": 10.7631,
-        "1m_pct": -7.1091
+        "price": 72.175,
+        "pe_ratio": 46.58,
+        "1d_pct": -3.2636,
+        "1w_pct": 3.8489,
+        "1m_pct": -10.1966
       },
       {
         "symbol": "SOXX",
-        "price": 147.3,
-        "pe_ratio": 25.45,
-        "1d_pct": 4.3497,
-        "1w_pct": 15.0961,
-        "1m_pct": -4.9677
+        "price": 140.018,
+        "pe_ratio": 24.2,
+        "1d_pct": -4.9437,
+        "1w_pct": 4.4365,
+        "1m_pct": -6.7396
       },
       {
         "symbol": "VGT",
-        "price": 109.04,
-        "pe_ratio": 26.88,
-        "1d_pct": 1.527,
-        "1w_pct": 6.3183,
-        "1m_pct": -5.4129
+        "price": 105.95,
+        "pe_ratio": 26.12,
+        "1d_pct": -2.8338,
+        "1w_pct": 0.78,
+        "1m_pct": -8.3081
       }
     ]
   },
