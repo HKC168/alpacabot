@@ -1,0 +1,1411 @@
+{
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-08T00:24:51.594927",
+  "account_id": "PA3CVCWGFPAM",
+  "account_name": "Han Paper Account",
+  "strategy_id": "top10_nasdaq_equal",
+  "nav": {
+    "current": 87541.9,
+    "previous_day": 87541.9,
+    "change_pct": 0.0
+  },
+  "cash": 2182.67,
+  "equity": 87541.9,
+  "buying_power": 241587.93,
+  "drawdown": {
+    "current_pct": 19.5766,
+    "max_pct": 21.9642,
+    "peak_nav": 108851.33
+  },
+  "benchmark": {
+    "nasdaq_1d_pct": -1.4915,
+    "sp500_1d_pct": -1.0214
+  },
+  "holdings": [
+    {
+      "symbol": "AAPL",
+      "qty": 25.0,
+      "market_value": 8723.25,
+      "avg_cost": 352.729259,
+      "current_price": 348.93,
+      "unrealized_pl": -94.981475,
+      "unrealized_plpc": -0.01077
+    },
+    {
+      "symbol": "AMD",
+      "qty": 19.0,
+      "market_value": 8127.82,
+      "avg_cost": 518.913684,
+      "current_price": 427.78,
+      "unrealized_pl": -1731.539996,
+      "unrealized_plpc": -0.17562
+    },
+    {
+      "symbol": "AMZN",
+      "qty": 35.0,
+      "market_value": 8932.35,
+      "avg_cost": 271.961389,
+      "current_price": 255.21,
+      "unrealized_pl": -586.298615,
+      "unrealized_plpc": -0.06159
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 28.0,
+      "market_value": 8656.2,
+      "avg_cost": 353.621429,
+      "current_price": 309.15,
+      "unrealized_pl": -1245.200012,
+      "unrealized_plpc": -0.12576
+    },
+    {
+      "symbol": "GOOGL",
+      "qty": 31.0,
+      "market_value": 8926.14,
+      "avg_cost": 293.163226,
+      "current_price": 287.94,
+      "unrealized_pl": -161.920006,
+      "unrealized_plpc": -0.01782
+    },
+    {
+      "symbol": "META",
+      "qty": 14.0,
+      "market_value": 9119.46,
+      "avg_cost": 624.893571,
+      "current_price": 651.39,
+      "unrealized_pl": 370.950006,
+      "unrealized_plpc": 0.0424
+    },
+    {
+      "symbol": "MSFT",
+      "qty": 19.0,
+      "market_value": 8722.9988,
+      "avg_cost": 515.59,
+      "current_price": 459.1052,
+      "unrealized_pl": -1073.2112,
+      "unrealized_plpc": -0.10955
+    },
+    {
+      "symbol": "MU",
+      "qty": 12.0,
+      "market_value": 8119.0272,
+      "avg_cost": 707.335833,
+      "current_price": 676.5856,
+      "unrealized_pl": -369.002796,
+      "unrealized_plpc": -0.04347
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 64.0,
+      "market_value": 8346.24,
+      "avg_cost": 154.318282,
+      "current_price": 130.41,
+      "unrealized_pl": -1530.130048,
+      "unrealized_plpc": -0.15493
+    },
+    {
+      "symbol": "TSLA",
+      "qty": 21.0,
+      "market_value": 7685.7438,
+      "avg_cost": 390.880952,
+      "current_price": 365.9878,
+      "unrealized_pl": -522.756192,
+      "unrealized_plpc": -0.06368
+    }
+  ],
+  "top10_today": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "market_cap": 5078416097280.0,
+      "price": 349.46,
+      "pe_ratio": 38.92,
+      "rank": 1,
+      "1d_pct": 1.038,
+      "1w_pct": -1.2825,
+      "1m_pct": 1.6142
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "market_cap": 3537598414848.0,
+      "price": 287.75,
+      "pe_ratio": 15.03,
+      "rank": 2,
+      "1d_pct": 0.8269,
+      "1w_pct": -2.5105,
+      "1m_pct": 1.8332
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "market_cap": 3405430128640.0,
+      "price": 458.57,
+      "pe_ratio": 23.93,
+      "rank": 3,
+      "1d_pct": 1.9044,
+      "1w_pct": -5.8764,
+      "1m_pct": -14.2694
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "market_cap": 3160117608448.0,
+      "price": 130.87,
+      "pe_ratio": 14.06,
+      "rank": 4,
+      "1d_pct": -5.7201,
+      "1w_pct": -14.0746,
+      "1m_pct": -27.8198
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "market_cap": 2760161624064.0,
+      "price": 255.26,
+      "pe_ratio": 20.64,
+      "rank": 5,
+      "1d_pct": 0.2907,
+      "1w_pct": -1.345,
+      "1m_pct": -1.9023
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "market_cap": 1663090425856.0,
+      "price": 650.6,
+      "pe_ratio": 21.46,
+      "rank": 6,
+      "1d_pct": 3.9795,
+      "1w_pct": 2.7042,
+      "1m_pct": 7.523
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "market_cap": 1480875442176.0,
+      "price": 310.22,
+      "pe_ratio": 37.6,
+      "rank": 7,
+      "1d_pct": -2.1943,
+      "1w_pct": -4.3417,
+      "1m_pct": 6.411
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "market_cap": 1455089254400.0,
+      "price": 368.12,
+      "pe_ratio": 404.53,
+      "rank": 8,
+      "1d_pct": -10.3568,
+      "1w_pct": -11.0241,
+      "1m_pct": 7.1081
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "market_cap": 769621622784.0,
+      "price": 678.12,
+      "pe_ratio": 9.12,
+      "rank": 9,
+      "1d_pct": -6.7338,
+      "1w_pct": -1.7872,
+      "1m_pct": 3.3105
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "market_cap": 709510103040.0,
+      "price": 428.69,
+      "pe_ratio": 91.6,
+      "rank": 10,
+      "1d_pct": -4.9763,
+      "1w_pct": 0.2127,
+      "1m_pct": 6.0064
+    }
+  ],
+  "prediction_tomorrow": [
+    {
+      "rank": 1,
+      "symbol": "AAPL",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 2,
+      "symbol": "GOOGL",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 3,
+      "symbol": "MSFT",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 4,
+      "symbol": "NVDA",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 5,
+      "symbol": "AMZN",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 6,
+      "symbol": "META",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 7,
+      "symbol": "AVGO",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 8,
+      "symbol": "TSLA",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 9,
+      "symbol": "MU",
+      "reason": "市值持續居前10，保持觀察"
+    },
+    {
+      "rank": 10,
+      "symbol": "AMD",
+      "reason": "市值持續居前10，保持觀察"
+    }
+  ],
+  "orders_today": [
+    {
+      "order_id": "65443efa-59ce-4b87-acf2-f896120d53b4",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 305.7,
+      "created_at": "2026-12-04T21:35:06.243519Z"
+    },
+    {
+      "order_id": "5e5af969-4441-45ea-aaa0-267b02e78475",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 3.0,
+      "status": "filled",
+      "filled_qty": 3.0,
+      "filled_avg_price": 128.506667,
+      "created_at": "2026-12-04T21:35:06.144307Z"
+    },
+    {
+      "order_id": "2d39ef82-4439-46e2-b081-799c26f18f06",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 348.585,
+      "created_at": "2026-12-04T21:35:06.013029Z"
+    },
+    {
+      "order_id": "9f1c570c-0bbe-4b21-85bb-4f56c1da500b",
+      "symbol": "AMZN",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 255.36,
+      "created_at": "2026-12-04T21:35:06.038567Z"
+    },
+    {
+      "order_id": "def72fc1-42ad-4561-8424-62906c10bbdb",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 151.09,
+      "created_at": "2026-12-03T16:01:46.872239Z"
+    },
+    {
+      "order_id": "3b93962f-aa62-4c99-9376-41acec440dce",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 345.06,
+      "created_at": "2026-12-03T16:01:46.663971Z"
+    },
+    {
+      "order_id": "13ff2aa9-644c-4fd9-a0c0-2b31ac707386",
+      "symbol": "GOOGL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 291.31,
+      "created_at": "2026-12-03T16:01:46.396897Z"
+    },
+    {
+      "order_id": "f9f7748b-3d1c-4142-8777-2e69a13134b5",
+      "symbol": "AMZN",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 258.58,
+      "created_at": "2026-12-03T16:01:46.148501Z"
+    },
+    {
+      "order_id": "9d1bfe10-a247-4d49-a59a-d84a861cbcba",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 474.65,
+      "created_at": "2026-12-02T11:57:33.776281Z"
+    },
+    {
+      "order_id": "13e6f701-3d9e-4204-ab57-9137db6104e0",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 350.94,
+      "created_at": "2026-12-02T11:57:33.455284Z"
+    },
+    {
+      "order_id": "5278010e-076d-423b-b13e-eab739675b0a",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 457.445,
+      "created_at": "2026-12-02T11:57:33.160361Z"
+    },
+    {
+      "order_id": "7bdafc1b-0f45-4a86-970b-14068bc8b049",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 299.0,
+      "created_at": "2026-12-02T11:57:32.971655Z"
+    },
+    {
+      "order_id": "d5a7191d-f7f0-49e2-8417-fa985c08b6d2",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 420.02,
+      "created_at": "2026-12-02T11:57:32.796099Z"
+    },
+    {
+      "order_id": "cef6f9bf-3ea9-41c6-a82a-b799a45bad12",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 339.57,
+      "created_at": "2026-12-02T11:57:32.614487Z"
+    },
+    {
+      "order_id": "efa05cb3-84c5-48e5-84d6-d570e9671a72",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 152.64,
+      "created_at": "2026-12-02T11:57:32.426802Z"
+    },
+    {
+      "order_id": "cff409ba-815a-474a-a2cf-2b7e089a8298",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 715.7,
+      "created_at": "2026-12-02T11:57:32.239844Z"
+    },
+    {
+      "order_id": "91280a58-8ef9-456d-9e0b-4506c9f7a1e5",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 350.2,
+      "created_at": "2026-12-01T04:06:02.163858Z"
+    },
+    {
+      "order_id": "d0f66f14-3b03-4660-9a3a-1342b06008e2",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 441.5,
+      "created_at": "2026-12-01T04:06:01.573703Z"
+    },
+    {
+      "order_id": "b9b2e04f-b78d-437b-926f-3a92044e79c1",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 295.97,
+      "created_at": "2026-12-01T04:06:01.29666Z"
+    },
+    {
+      "order_id": "fd3d0345-e435-4a0e-9a8e-4066f6f14932",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 157.27,
+      "created_at": "2026-12-01T04:06:01.857323Z"
+    },
+    {
+      "order_id": "e70c0a90-ab7a-441f-8add-9d9404234090",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 431.84,
+      "created_at": "2026-11-27T22:15:55.380458Z"
+    },
+    {
+      "order_id": "db6b3960-38e2-4fd2-8775-1c3c44ae82d6",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 494.5,
+      "created_at": "2026-11-27T22:15:55.526459Z"
+    },
+    {
+      "order_id": "9c106a5b-bfef-4169-b9dd-5da638e75362",
+      "symbol": "GOOGL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 281.37,
+      "created_at": "2026-11-27T22:15:55.828454Z"
+    },
+    {
+      "order_id": "653fcdef-606a-4f8c-ab62-dcbc7b5bd156",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 684.83,
+      "created_at": "2026-11-27T22:15:55.306126Z"
+    },
+    {
+      "order_id": "fae63442-bbc2-4cb5-b1fe-3d5e41637267",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 148.97,
+      "created_at": "2026-11-27T22:15:55.684896Z"
+    },
+    {
+      "order_id": "62d8008b-f961-499b-a583-4afeaa731861",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 150.09,
+      "created_at": "2026-11-25T22:41:05.221697Z"
+    },
+    {
+      "order_id": "62a55ad6-ffd1-4e5c-b178-269d40339c01",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 625.11,
+      "created_at": "2026-11-25T22:41:06.062407Z"
+    },
+    {
+      "order_id": "3e62e863-1bf9-48e6-a424-010ae64c8e3a",
+      "symbol": "AMZN",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 249.44,
+      "created_at": "2026-11-25T22:41:05.764901Z"
+    },
+    {
+      "order_id": "3544c844-dcba-45bf-9f26-fa0e9ddd5474",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 306.67,
+      "created_at": "2026-11-25T22:41:04.930452Z"
+    },
+    {
+      "order_id": "737ebeaa-0844-4afe-8811-5421a02e34fa",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 416.04,
+      "created_at": "2026-11-25T22:41:05.49019Z"
+    },
+    {
+      "order_id": "cc088ef4-d765-4a52-8a05-0c62508efda4",
+      "symbol": "AMZN",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 242.05,
+      "created_at": "2026-11-24T23:13:38.012259Z"
+    },
+    {
+      "order_id": "aa8fd9b6-094e-4d55-bbc3-044a3622e6a8",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 349.63,
+      "created_at": "2026-11-24T23:13:37.799097Z"
+    },
+    {
+      "order_id": "92d38804-fe8e-4b58-91af-b9ea96d47d9b",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 264.62,
+      "created_at": "2026-11-24T23:13:39.473893Z"
+    },
+    {
+      "order_id": "7d6931ff-df32-49a1-958e-b3078224be31",
+      "symbol": "META",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 574.58,
+      "created_at": "2026-11-24T23:13:37.587006Z"
+    },
+    {
+      "order_id": "6edf561d-19e6-46a4-88cd-4a8291599387",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 570.56,
+      "created_at": "2026-11-24T23:13:40.031574Z"
+    },
+    {
+      "order_id": "6402e364-be90-42bb-b5e7-64913469df2b",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 143.03,
+      "created_at": "2026-11-24T23:13:39.73948Z"
+    },
+    {
+      "order_id": "3fa05bbd-081f-4f68-85ad-6299c586aa67",
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 485.51,
+      "created_at": "2026-11-24T23:13:39.266618Z"
+    },
+    {
+      "order_id": "f8ad33fb-0951-457d-8006-8ffadbf11fb3",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 365.35,
+      "created_at": "2026-11-24T23:13:37.372412Z"
+    },
+    {
+      "order_id": "deb708f2-9151-4783-bf02-94c3919d7ebf",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 490.37,
+      "created_at": "2026-11-24T01:09:31.293671Z"
+    },
+    {
+      "order_id": "db0c8a40-65bc-4d8a-b4e8-66a3b264c0b6",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 346.945,
+      "created_at": "2026-11-24T01:09:31.041794Z"
+    },
+    {
+      "order_id": "b5c929a6-c6e0-4083-9968-10baed98f1e0",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 423.29,
+      "created_at": "2026-11-24T01:09:30.285401Z"
+    },
+    {
+      "order_id": "a27ab298-4a0d-4dee-ad2a-ae694a930067",
+      "symbol": "AMZN",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 252.47,
+      "created_at": "2026-11-24T01:09:29.996494Z"
+    },
+    {
+      "order_id": "84293efa-fd36-4818-a3e9-84e1907a5757",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 301.355,
+      "created_at": "2026-11-24T01:09:31.544078Z"
+    },
+    {
+      "order_id": "70753d35-6f34-4b29-942d-45f8b96c0332",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": 11.0,
+      "status": "filled",
+      "filled_qty": 11.0,
+      "filled_avg_price": 157.677273,
+      "created_at": "2026-11-24T01:09:29.599678Z"
+    },
+    {
+      "order_id": "36912ad7-617d-4d80-8b81-0597c7b63a5c",
+      "symbol": "GOOGL",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 280.07,
+      "created_at": "2026-11-24T01:09:30.551147Z"
+    },
+    {
+      "order_id": "3446da0e-c077-4d44-8c8a-87ac2cb0bd56",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 383.4,
+      "created_at": "2026-11-24T01:09:29.753077Z"
+    },
+    {
+      "order_id": "1114d6ac-df84-4785-9bb7-930b7d5b7084",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 590.59,
+      "created_at": "2026-11-24T01:09:30.79002Z"
+    },
+    {
+      "order_id": "ec59e023-eb1a-4a08-b1a0-77d4921eb7c4",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 650.74,
+      "created_at": "2026-11-24T01:09:29.172784Z"
+    },
+    {
+      "order_id": "ba702541-248c-4ed8-817f-768bcc086908",
+      "symbol": "META",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 592.34,
+      "created_at": "2026-11-20T21:27:47.939823Z"
+    },
+    {
+      "order_id": "b256cdc2-02fc-45e4-a2c8-016c59114009",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 5.0,
+      "status": "filled",
+      "filled_qty": 5.0,
+      "filled_avg_price": 161.09,
+      "created_at": "2026-11-20T21:27:49.411981Z"
+    },
+    {
+      "order_id": "9458cdb3-57a0-4dee-b68a-c9d83c29b832",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 683.18,
+      "created_at": "2026-11-20T21:27:48.779474Z"
+    },
+    {
+      "order_id": "811e25f5-6f29-4802-b19a-96a53055004c",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 465.18,
+      "created_at": "2026-11-20T21:27:48.548573Z"
+    },
+    {
+      "order_id": "6bd12d8b-fd96-4b3c-91b4-c52a7c31054c",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 378.29,
+      "created_at": "2026-11-20T21:27:49.216146Z"
+    },
+    {
+      "order_id": "6860150c-c571-4ae5-b95b-1cd0a9323316",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 282.73,
+      "created_at": "2026-11-20T21:27:48.082994Z"
+    },
+    {
+      "order_id": "62f4b4ad-1d39-4c56-821c-c8309d6b663b",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 321.95,
+      "created_at": "2026-11-20T21:27:49.004931Z"
+    },
+    {
+      "order_id": "bc2ed759-07f6-40b1-81dc-12f49c88be62",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 349.31,
+      "created_at": "2026-11-20T21:27:48.196259Z"
+    },
+    {
+      "order_id": "97b55393-2908-40b9-a4f2-cecec27e8480",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 339.76,
+      "created_at": "2026-11-19T21:44:17.426503Z"
+    },
+    {
+      "order_id": "a5274d05-5c66-4958-9370-ec38df93174a",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 274.57,
+      "created_at": "2026-11-19T21:44:17.874012Z"
+    },
+    {
+      "order_id": "7eecf751-41ff-4966-b924-5807a19071ec",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 352.205,
+      "created_at": "2026-11-19T21:44:18.126944Z"
+    },
+    {
+      "order_id": "4f2788ca-082f-4fec-ae74-7ddada4248e6",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 366.69,
+      "created_at": "2026-11-19T21:44:17.734676Z"
+    },
+    {
+      "order_id": "4dd45074-e0ca-4b9f-b800-7643e13dac67",
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 491.11,
+      "created_at": "2026-11-19T21:44:18.009485Z"
+    },
+    {
+      "order_id": "40e827b3-7b52-47e9-9282-6e6f84f071c9",
+      "symbol": "AMZN",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 252.05,
+      "created_at": "2026-11-19T21:44:17.584374Z"
+    },
+    {
+      "order_id": "20aa67b7-0f52-41d4-989a-8f7dad2013f3",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 656.16,
+      "created_at": "2026-11-19T21:44:18.405074Z"
+    },
+    {
+      "order_id": "cc584487-ae95-4424-a9dd-e3cae88436e5",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 142.52,
+      "created_at": "2026-11-19T21:44:18.277607Z"
+    },
+    {
+      "order_id": "fae15b97-5bee-43ed-85f0-794acc197e24",
+      "symbol": "AMZN",
+      "side": "buy",
+      "qty": 35.0,
+      "status": "filled",
+      "filled_qty": 35.0,
+      "filled_avg_price": 273.64,
+      "created_at": "2026-11-18T21:32:01.697473Z"
+    },
+    {
+      "order_id": "f6707503-fd18-4ffb-91e8-ca5198f20ab5",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 18.0,
+      "status": "filled",
+      "filled_qty": 18.0,
+      "filled_avg_price": 521.118333,
+      "created_at": "2026-11-18T21:32:01.462936Z"
+    },
+    {
+      "order_id": "ddbc3547-5a3f-4e08-a918-0af46ed16c3c",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": 24.0,
+      "status": "filled",
+      "filled_qty": 24.0,
+      "filled_avg_price": 391.50875,
+      "created_at": "2026-11-18T21:32:02.232384Z"
+    },
+    {
+      "order_id": "da55811d-4140-4bbb-9b76-9663230dbec9",
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 27.0,
+      "status": "filled",
+      "filled_qty": 27.0,
+      "filled_avg_price": 353.8,
+      "created_at": "2026-11-18T21:32:03.011021Z"
+    },
+    {
+      "order_id": "9c8c6195-0002-43ae-9b0a-3ba8c3c83dbd",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 13.0,
+      "status": "filled",
+      "filled_qty": 13.0,
+      "filled_avg_price": 740.75,
+      "created_at": "2026-11-18T21:32:01.957943Z"
+    },
+    {
+      "order_id": "47dff93d-45d1-49a7-85d5-6e3bd3cba202",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 18.0,
+      "status": "filled",
+      "filled_qty": 18.0,
+      "filled_avg_price": 540.89,
+      "created_at": "2026-11-18T21:32:00.702713Z"
+    },
+    {
+      "order_id": "3f7351f3-9054-49ba-9da6-6cb97550016e",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 63.0,
+      "status": "filled",
+      "filled_qty": 63.0,
+      "filled_avg_price": 155.755397,
+      "created_at": "2026-11-18T21:32:00.953979Z"
+    },
+    {
+      "order_id": "2df37bea-bc06-4373-a015-469e8cdf5cb1",
+      "symbol": "GOOGL",
+      "side": "buy",
+      "qty": 33.0,
+      "status": "filled",
+      "filled_qty": 33.0,
+      "filled_avg_price": 294.171516,
+      "created_at": "2026-11-18T21:32:02.487667Z"
+    },
+    {
+      "order_id": "236c48ab-02a9-447b-a449-14367fd8ed82",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 15.0,
+      "status": "filled",
+      "filled_qty": 15.0,
+      "filled_avg_price": 627.305333,
+      "created_at": "2026-11-18T21:32:02.759185Z"
+    },
+    {
+      "order_id": "fc35409c-a687-46c6-9c02-a66e5313e0ab",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 26.0,
+      "status": "filled",
+      "filled_qty": 26.0,
+      "filled_avg_price": 363.001154,
+      "created_at": "2026-11-18T21:32:01.225872Z"
+    },
+    {
+      "order_id": "f6b95b76-d397-4f12-8a47-6f837584297f",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": 60.0,
+      "status": "filled",
+      "filled_qty": 60.0,
+      "filled_avg_price": 158.674333,
+      "created_at": "2026-11-17T21:52:29.461916Z"
+    },
+    {
+      "order_id": "cab88803-5105-4f62-bc68-18051363d3e8",
+      "symbol": "AMZN",
+      "side": "sell",
+      "qty": 36.0,
+      "status": "filled",
+      "filled_qty": 36.0,
+      "filled_avg_price": 260.69,
+      "created_at": "2026-11-17T21:52:30.704756Z"
+    },
+    {
+      "order_id": "c69f1df5-d9f6-4d6f-97cf-11888a781fcd",
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 18.0,
+      "status": "filled",
+      "filled_qty": 18.0,
+      "filled_avg_price": 505.49,
+      "created_at": "2026-11-17T21:52:29.254696Z"
+    },
+    {
+      "order_id": "bdd5ae15-aa6c-4ef1-9b2f-6591e60ba322",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 26.0,
+      "status": "filled",
+      "filled_qty": 26.0,
+      "filled_avg_price": 353.612692,
+      "created_at": "2026-11-17T21:52:30.498014Z"
+    },
+    {
+      "order_id": "9f982410-b411-49e3-be9d-a49ff3fa96cd",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 18.0,
+      "status": "filled",
+      "filled_qty": 18.0,
+      "filled_avg_price": 517.09,
+      "created_at": "2026-11-17T21:52:29.877153Z"
+    },
+    {
+      "order_id": "902a8a60-152b-4498-aade-dec73875ee83",
+      "symbol": "META",
+      "side": "sell",
+      "qty": 15.0,
+      "status": "filled",
+      "filled_qty": 15.0,
+      "filled_avg_price": 617.742,
+      "created_at": "2026-11-17T21:52:30.084887Z"
+    },
+    {
+      "order_id": "6651cfe6-ea5f-44f7-bc56-59ad38b633f6",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 24.0,
+      "status": "filled",
+      "filled_qty": 24.0,
+      "filled_avg_price": 387.95,
+      "created_at": "2026-11-17T21:52:28.835645Z"
+    },
+    {
+      "order_id": "4ed2ca2c-f768-4ef8-88a1-4dbadd9e6b77",
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 33.0,
+      "status": "filled",
+      "filled_qty": 33.0,
+      "filled_avg_price": 283.935455,
+      "created_at": "2026-11-17T21:52:29.046354Z"
+    },
+    {
+      "order_id": "329aeeaa-cc2a-4c90-93b1-4711bca6585a",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 13.0,
+      "status": "filled",
+      "filled_qty": 13.0,
+      "filled_avg_price": 721.0,
+      "created_at": "2026-11-17T21:52:29.668225Z"
+    },
+    {
+      "order_id": "fde16521-e90e-4fdb-985d-5290ab7ec163",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 28.0,
+      "status": "filled",
+      "filled_qty": 28.0,
+      "filled_avg_price": 350.766786,
+      "created_at": "2026-11-17T21:52:30.292931Z"
+    },
+    {
+      "order_id": "c7c7b715-a041-4858-a7b6-9a73a8ab7b71",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 380.72,
+      "created_at": "2026-11-16T22:59:40.460409Z"
+    },
+    {
+      "order_id": "a9e46770-d7c0-4911-901e-de6c8f7e3f9d",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 352.86,
+      "created_at": "2026-11-16T22:59:40.275078Z"
+    },
+    {
+      "order_id": "e14ad230-9328-4876-a8dc-8f050bb22237",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 720.0,
+      "created_at": "2026-11-16T22:59:40.759073Z"
+    },
+    {
+      "order_id": "5297bf8e-da14-447b-a6fe-39998b90c26d",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 345.33,
+      "created_at": "2026-11-13T20:37:31.45011Z"
+    },
+    {
+      "order_id": "46963089-929a-4644-8a7f-8f189e29dc5c",
+      "symbol": "AMZN",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 265.83,
+      "created_at": "2026-11-13T20:37:31.161193Z"
+    },
+    {
+      "order_id": "e06cb300-8ff8-4685-b042-c5f8f0ca04a2",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 530.8,
+      "created_at": "2026-11-13T20:37:30.86246Z"
+    },
+    {
+      "order_id": "dd593a14-6114-49d5-88ec-ec76b66780b2",
+      "symbol": "META",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 640.24,
+      "created_at": "2026-11-13T20:37:30.556277Z"
+    },
+    {
+      "order_id": "da443bd5-c3c8-4743-ab91-9a8dab9e23f7",
+      "symbol": "MU",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 789.14,
+      "created_at": "2026-11-12T21:01:27.796786Z"
+    },
+    {
+      "order_id": "c43070d7-9971-4ae7-8630-7ea18a36c611",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 3.0,
+      "status": "filled",
+      "filled_qty": 3.0,
+      "filled_avg_price": 166.67,
+      "created_at": "2026-11-12T21:01:28.352758Z"
+    },
+    {
+      "order_id": "9c461509-bbd1-42c0-a31c-4299f210d8da",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 626.52,
+      "created_at": "2026-11-12T21:01:28.638683Z"
+    },
+    {
+      "order_id": "687c5a10-34cd-413a-9050-a9b47d49e385",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 2.0,
+      "status": "filled",
+      "filled_qty": 2.0,
+      "filled_avg_price": 355.79,
+      "created_at": "2026-11-12T21:01:27.539416Z"
+    },
+    {
+      "order_id": "f46581cd-f5ad-480f-b9c0-3d20f910b1cb",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 566.13,
+      "created_at": "2026-11-12T21:01:28.050021Z"
+    },
+    {
+      "order_id": "22f023a0-cb0f-4d94-a228-c414501031da",
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 533.85,
+      "created_at": "2026-11-10T20:34:05.38294Z"
+    },
+    {
+      "order_id": "51083baa-2eec-4a0b-93a4-78ad47aa25f3",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 3.0,
+      "status": "filled",
+      "filled_qty": 3.0,
+      "filled_avg_price": 168.21,
+      "created_at": "2026-11-10T20:34:05.185099Z"
+    },
+    {
+      "order_id": "9307e34c-1bc1-4c71-a7bf-08e22e937f1a",
+      "symbol": "AMZN",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 271.74,
+      "created_at": "2026-11-10T20:34:05.011406Z"
+    },
+    {
+      "order_id": "add5a875-fca3-4832-8bf1-cac1d2932fb6",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 332.52,
+      "created_at": "2026-11-10T20:34:04.944621Z"
+    }
+  ],
+  "watchlist": {
+    "科技龍頭": [
+      {
+        "symbol": "AAPL",
+        "price": 349.46,
+        "pe_ratio": 38.92,
+        "1d_pct": 1.038,
+        "1w_pct": -1.2825,
+        "1m_pct": 1.6142
+      },
+      {
+        "symbol": "MSFT",
+        "price": 458.57,
+        "pe_ratio": 23.93,
+        "1d_pct": 1.9044,
+        "1w_pct": -5.8764,
+        "1m_pct": -14.2694
+      },
+      {
+        "symbol": "NVDA",
+        "price": 130.87,
+        "pe_ratio": 14.06,
+        "1d_pct": -5.7201,
+        "1w_pct": -14.0746,
+        "1m_pct": -27.8198
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 287.75,
+        "pe_ratio": 15.03,
+        "1d_pct": 0.8269,
+        "1w_pct": -2.5105,
+        "1m_pct": 1.8332
+      },
+      {
+        "symbol": "META",
+        "price": 650.6,
+        "pe_ratio": 21.46,
+        "1d_pct": 3.9795,
+        "1w_pct": 2.7042,
+        "1m_pct": 7.523
+      }
+    ],
+    "AI 概念": [
+      {
+        "symbol": "AMD",
+        "price": 428.69,
+        "pe_ratio": 91.6,
+        "1d_pct": -4.9763,
+        "1w_pct": 0.2127,
+        "1m_pct": 6.0064
+      },
+      {
+        "symbol": "PLTR",
+        "price": 177.56,
+        "pe_ratio": 119.17,
+        "1d_pct": -0.2023,
+        "1w_pct": 5.4457,
+        "1m_pct": 14.5622
+      },
+      {
+        "symbol": "AI",
+        "price": 6.1,
+        "pe_ratio": -12.97,
+        "1d_pct": -9.3611,
+        "1w_pct": -41.6826,
+        "1m_pct": -46.3972
+      },
+      {
+        "symbol": "SNOW",
+        "price": 282.53,
+        "pe_ratio": 90.04,
+        "1d_pct": -3.6359,
+        "1w_pct": -2.9807,
+        "1m_pct": 4.8193
+      },
+      {
+        "symbol": "CRWD",
+        "price": 245.47,
+        "pe_ratio": 2045.58,
+        "1d_pct": -8.1703,
+        "1w_pct": 4.3487,
+        "1m_pct": 13.0157
+      }
+    ],
+    "ETF": [
+      {
+        "symbol": "QQQ",
+        "price": 644.16,
+        "pe_ratio": 24.19,
+        "1d_pct": -1.5663,
+        "1w_pct": -2.1257,
+        "1m_pct": -0.4466
+      },
+      {
+        "symbol": "SPY",
+        "price": 721.14,
+        "pe_ratio": 21.88,
+        "1d_pct": -0.9532,
+        "1w_pct": -1.6073,
+        "1m_pct": -1.618
+      },
+      {
+        "symbol": "ARKK",
+        "price": 70.2,
+        "pe_ratio": 45.31,
+        "1d_pct": -2.4865,
+        "1w_pct": -1.777,
+        "1m_pct": -4.0328
+      },
+      {
+        "symbol": "SOXX",
+        "price": 131.86,
+        "pe_ratio": 22.78,
+        "1d_pct": -4.1715,
+        "1w_pct": -4.3869,
+        "1m_pct": -0.0303
+      },
+      {
+        "symbol": "VGT",
+        "price": 103.03,
+        "pe_ratio": 25.4,
+        "1d_pct": -2.1557,
+        "1w_pct": -2.8752,
+        "1m_pct": -3.7642
+      }
+    ]
+  },
+  "disclaimer": "⚠️ 本報告所有內容僅供資訊整理與研究參考，不構成任何投資建議。"
+}
