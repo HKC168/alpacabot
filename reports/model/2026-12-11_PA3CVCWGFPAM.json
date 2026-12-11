@@ -1,19 +1,19 @@
 {
   "report_date": "2026-12-11",
-  "generated_at": "2026-12-11T04:16:26.169922",
+  "generated_at": "2026-12-11T10:47:53.991796",
   "account_id": "PA3CVCWGFPAM",
   "account_name": "Han Paper Account",
   "strategy_id": "top10_nasdaq_equal",
   "nav": {
-    "current": 85465.65,
-    "previous_day": 85465.65,
+    "current": 86373.44,
+    "previous_day": 86373.44,
     "change_pct": 0.0
   },
-  "cash": 2137.44,
-  "equity": 85465.65,
-  "buying_power": 234978.95,
+  "cash": 2137.38,
+  "equity": 86373.44,
+  "buying_power": 236618.58,
   "drawdown": {
-    "current_pct": 21.4841,
+    "current_pct": 20.6501,
     "max_pct": 21.9642,
     "peak_nav": 108851.33
   },
@@ -25,92 +25,92 @@
     {
       "symbol": "AAPL",
       "qty": 25.0,
-      "market_value": 8531.0,
+      "market_value": 8542.75,
       "avg_cost": 352.4284,
-      "current_price": 341.24,
-      "unrealized_pl": -279.71,
-      "unrealized_plpc": -0.03175
+      "current_price": 341.71,
+      "unrealized_pl": -267.96,
+      "unrealized_plpc": -0.03041
     },
     {
       "symbol": "AMD",
       "qty": 20.0,
-      "market_value": 8059.8,
+      "market_value": 8250.0,
       "avg_cost": 514.551,
-      "current_price": 402.99,
-      "unrealized_pl": -2231.22,
-      "unrealized_plpc": -0.21681
+      "current_price": 412.5,
+      "unrealized_pl": -2041.02,
+      "unrealized_plpc": -0.19833
     },
     {
       "symbol": "AMZN",
       "qty": 34.0,
-      "market_value": 8483.0,
+      "market_value": 8494.56,
       "avg_cost": 271.318235,
-      "current_price": 249.5,
-      "unrealized_pl": -741.81999,
-      "unrealized_plpc": -0.08042
+      "current_price": 249.84,
+      "unrealized_pl": -730.25999,
+      "unrealized_plpc": -0.07916
     },
     {
       "symbol": "AVGO",
       "qty": 27.0,
-      "market_value": 8588.16,
-      "avg_cost": 353.621429,
-      "current_price": 318.08,
-      "unrealized_pl": -959.618583,
-      "unrealized_plpc": -0.10051
+      "market_value": 8783.1,
+      "avg_cost": 353.274815,
+      "current_price": 325.3,
+      "unrealized_pl": -755.320005,
+      "unrealized_plpc": -0.07919
     },
     {
       "symbol": "GOOGL",
       "qty": 31.0,
-      "market_value": 8368.76,
+      "market_value": 8372.79,
       "avg_cost": 292.659355,
-      "current_price": 269.96,
-      "unrealized_pl": -703.680005,
-      "unrealized_plpc": -0.07756
+      "current_price": 270.09,
+      "unrealized_pl": -699.650005,
+      "unrealized_plpc": -0.07712
     },
     {
       "symbol": "META",
       "qty": 13.0,
-      "market_value": 8343.66,
+      "market_value": 8397.35,
       "avg_cost": 624.821538,
-      "current_price": 641.82,
-      "unrealized_pl": 220.980006,
-      "unrealized_plpc": 0.02721
+      "current_price": 645.95,
+      "unrealized_pl": 274.670006,
+      "unrealized_plpc": 0.03382
     },
     {
       "symbol": "MSFT",
       "qty": 19.0,
-      "market_value": 8342.52,
+      "market_value": 8377.48,
       "avg_cost": 512.170526,
-      "current_price": 439.08,
-      "unrealized_pl": -1388.719994,
-      "unrealized_plpc": -0.14271
+      "current_price": 440.92,
+      "unrealized_pl": -1353.759994,
+      "unrealized_plpc": -0.13911
     },
     {
       "symbol": "MU",
       "qty": 11.0,
-      "market_value": 7755.0,
-      "avg_cost": 705.655385,
-      "current_price": 705.0,
-      "unrealized_pl": -7.209235,
-      "unrealized_plpc": -0.00093
+      "market_value": 7970.93,
+      "avg_cost": 699.274545,
+      "current_price": 724.63,
+      "unrealized_pl": 278.910005,
+      "unrealized_plpc": 0.03626
     },
     {
       "symbol": "NVDA",
       "qty": 66.0,
-      "market_value": 8244.06,
-      "avg_cost": 153.302687,
-      "current_price": 124.91,
-      "unrealized_pl": -1873.917342,
-      "unrealized_plpc": -0.18521
+      "market_value": 8372.1,
+      "avg_cost": 153.268636,
+      "current_price": 126.85,
+      "unrealized_pl": -1743.629976,
+      "unrealized_plpc": -0.17237
     },
     {
       "symbol": "TSLA",
       "qty": 25.0,
-      "market_value": 8612.25,
+      "market_value": 8675.0,
       "avg_cost": 385.1712,
-      "current_price": 344.49,
-      "unrealized_pl": -1017.03,
-      "unrealized_plpc": -0.10562
+      "current_price": 347.0,
+      "unrealized_pl": -954.28,
+      "unrealized_plpc": -0.0991
     }
   ],
   "top10_today": [
@@ -119,7 +119,7 @@
       "name": "Apple Inc.",
       "market_cap": 4961722695680.0,
       "price": 341.43,
-      "pe_ratio": 38.23,
+      "pe_ratio": 38.02,
       "rank": 1,
       "1d_pct": -3.0772,
       "1w_pct": -1.5626,
@@ -152,7 +152,7 @@
       "name": "NVIDIA Corporation",
       "market_cap": 3032138645504.0,
       "price": 125.57,
-      "pe_ratio": 13.95,
+      "pe_ratio": 13.49,
       "rank": 4,
       "1d_pct": -5.4585,
       "1w_pct": -16.6036,
@@ -207,7 +207,7 @@
       "name": "Micron Technology, Inc.",
       "market_cap": 805542297600.0,
       "price": 709.77,
-      "pe_ratio": 8.95,
+      "pe_ratio": 9.55,
       "rank": 9,
       "1d_pct": -3.9657,
       "1w_pct": -6.7442,
@@ -278,6 +278,56 @@
     }
   ],
   "orders_today": [
+    {
+      "order_id": "a925f670-ecf0-46f2-b9e0-679e978a2c76",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "new",
+      "filled_qty": 0.0,
+      "filled_avg_price": 0.0,
+      "created_at": "2026-12-11T06:44:59.538971Z"
+    },
+    {
+      "order_id": "a63cbea9-759b-4a5f-8b2a-b979547989cc",
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "new",
+      "filled_qty": 0.0,
+      "filled_avg_price": 0.0,
+      "created_at": "2026-12-11T06:44:59.350032Z"
+    },
+    {
+      "order_id": "703b54aa-337a-4580-ae68-904557cb5829",
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "new",
+      "filled_qty": 0.0,
+      "filled_avg_price": 0.0,
+      "created_at": "2026-12-11T06:45:00.003982Z"
+    },
+    {
+      "order_id": "378e3b84-1b8f-4708-8fc5-1eae95524a7a",
+      "symbol": "MU",
+      "side": "buy",
+      "qty": 1.0,
+      "status": "new",
+      "filled_qty": 0.0,
+      "filled_avg_price": 0.0,
+      "created_at": "2026-12-11T06:45:00.286589Z"
+    },
+    {
+      "order_id": "c6703754-e445-4c71-be78-6054bc6f3939",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 1.0,
+      "status": "new",
+      "filled_qty": 0.0,
+      "filled_avg_price": 0.0,
+      "created_at": "2026-12-11T06:44:59.727619Z"
+    },
     {
       "order_id": "bf7acf61-4840-4ea4-af0f-ca72d3aac46e",
       "symbol": "AVGO",
@@ -1227,56 +1277,6 @@
       "filled_qty": 18.0,
       "filled_avg_price": 505.49,
       "created_at": "2026-11-17T21:52:29.254696Z"
-    },
-    {
-      "order_id": "bdd5ae15-aa6c-4ef1-9b2f-6591e60ba322",
-      "symbol": "AAPL",
-      "side": "sell",
-      "qty": 26.0,
-      "status": "filled",
-      "filled_qty": 26.0,
-      "filled_avg_price": 353.612692,
-      "created_at": "2026-11-17T21:52:30.498014Z"
-    },
-    {
-      "order_id": "9f982410-b411-49e3-be9d-a49ff3fa96cd",
-      "symbol": "AMD",
-      "side": "sell",
-      "qty": 18.0,
-      "status": "filled",
-      "filled_qty": 18.0,
-      "filled_avg_price": 517.09,
-      "created_at": "2026-11-17T21:52:29.877153Z"
-    },
-    {
-      "order_id": "902a8a60-152b-4498-aade-dec73875ee83",
-      "symbol": "META",
-      "side": "sell",
-      "qty": 15.0,
-      "status": "filled",
-      "filled_qty": 15.0,
-      "filled_avg_price": 617.742,
-      "created_at": "2026-11-17T21:52:30.084887Z"
-    },
-    {
-      "order_id": "6651cfe6-ea5f-44f7-bc56-59ad38b633f6",
-      "symbol": "TSLA",
-      "side": "sell",
-      "qty": 24.0,
-      "status": "filled",
-      "filled_qty": 24.0,
-      "filled_avg_price": 387.95,
-      "created_at": "2026-11-17T21:52:28.835645Z"
-    },
-    {
-      "order_id": "4ed2ca2c-f768-4ef8-88a1-4dbadd9e6b77",
-      "symbol": "GOOGL",
-      "side": "sell",
-      "qty": 33.0,
-      "status": "filled",
-      "filled_qty": 33.0,
-      "filled_avg_price": 283.935455,
-      "created_at": "2026-11-17T21:52:29.046354Z"
     }
   ],
   "watchlist": {
@@ -1284,7 +1284,7 @@
       {
         "symbol": "AAPL",
         "price": 341.43,
-        "pe_ratio": 38.23,
+        "pe_ratio": 38.02,
         "1d_pct": -3.0772,
         "1w_pct": -1.5626,
         "1m_pct": -1.9571
@@ -1300,7 +1300,7 @@
       {
         "symbol": "NVDA",
         "price": 125.57,
-        "pe_ratio": 13.95,
+        "pe_ratio": 13.49,
         "1d_pct": -5.4585,
         "1w_pct": -16.6036,
         "1m_pct": -25.531
@@ -1358,7 +1358,7 @@
       {
         "symbol": "CRWD",
         "price": 234.57,
-        "pe_ratio": 2132.45,
+        "pe_ratio": 1954.75,
         "1d_pct": -4.7895,
         "1w_pct": -13.6404,
         "1m_pct": 3.9024
